@@ -1,0 +1,1 @@
+[12-May-2020 10:00:54 UTC] PHP Deprecated:  Methods with the same name as their class will not be constructors in a future version of PHP; database has a deprecated constructor in /home/lrtlogistics/public_html/billing/Database/clsdatabase.php on line 9

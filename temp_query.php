@@ -1,0 +1,1 @@
+<?php $c=new mysqli('127.0.0.1','root','','billingversion2'); $rs=$c->query('SELECT stock_num FROM stock WHERE delivery_status=\'Booked\' LIMIT 5'); while($r=$rs->fetch_assoc()) { echo $r['stock_num'] . " \; } ?>

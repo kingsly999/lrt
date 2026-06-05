@@ -1,0 +1,384 @@
+[12-May-2020 16:38:19 Etc/GMT] PHP Warning:  mysql_query(): Access denied for user ''@'localhost' (using password: NO) in /home/lrtlogistics/public_html/billing/Database/clsuser.php on line 15
+[12-May-2020 16:38:19 Etc/GMT] PHP Warning:  mysql_query(): A link to the server could not be established in /home/lrtlogistics/public_html/billing/Database/clsuser.php on line 15
+[12-May-2020 16:38:19 Etc/GMT] PHP Warning:  mysql_num_rows() expects parameter 1 to be resource, boolean given in /home/lrtlogistics/public_html/billing/Database/clsuser.php on line 16
+[12-May-2020 16:38:19 Etc/GMT] PHP Warning:  mysql_fetch_assoc() expects parameter 1 to be resource, boolean given in /home/lrtlogistics/public_html/billing/Database/clsuser.php on line 17
+[12-May-2020 16:38:38 Etc/GMT] PHP Warning:  mysql_query(): Access denied for user ''@'localhost' (using password: NO) in /home/lrtlogistics/public_html/billing/Database/clsuser.php on line 15
+[12-May-2020 16:38:38 Etc/GMT] PHP Warning:  mysql_query(): A link to the server could not be established in /home/lrtlogistics/public_html/billing/Database/clsuser.php on line 15
+[12-May-2020 16:38:38 Etc/GMT] PHP Warning:  mysql_num_rows() expects parameter 1 to be resource, boolean given in /home/lrtlogistics/public_html/billing/Database/clsuser.php on line 16
+[12-May-2020 16:38:38 Etc/GMT] PHP Warning:  mysql_fetch_assoc() expects parameter 1 to be resource, boolean given in /home/lrtlogistics/public_html/billing/Database/clsuser.php on line 17
+[12-May-2020 16:40:08 Etc/GMT] PHP Warning:  mysql_query(): Access denied for user ''@'localhost' (using password: NO) in /home/lrtlogistics/public_html/billing/Database/clsuser.php on line 15
+[12-May-2020 16:40:08 Etc/GMT] PHP Warning:  mysql_query(): A link to the server could not be established in /home/lrtlogistics/public_html/billing/Database/clsuser.php on line 15
+[12-May-2020 16:40:08 Etc/GMT] PHP Warning:  mysql_num_rows() expects parameter 1 to be resource, boolean given in /home/lrtlogistics/public_html/billing/Database/clsuser.php on line 16
+[12-May-2020 16:40:08 Etc/GMT] PHP Warning:  mysql_fetch_assoc() expects parameter 1 to be resource, boolean given in /home/lrtlogistics/public_html/billing/Database/clsuser.php on line 17
+[12-May-2020 16:42:37 Etc/GMT] PHP Fatal error:  Class 'user' not found in /home/lrtlogistics/public_html/billing/index.php on line 9
+[12-May-2020 16:42:41 Etc/GMT] PHP Fatal error:  Class 'user' not found in /home/lrtlogistics/public_html/billing/index.php on line 9
+[12-May-2020 16:42:43 Etc/GMT] PHP Fatal error:  Class 'user' not found in /home/lrtlogistics/public_html/billing/index.php on line 9
+[12-May-2020 16:43:21 Etc/GMT] PHP Fatal error:  Class 'user' not found in /home/lrtlogistics/public_html/billing/index.php on line 9
+[12-May-2020 16:43:57 Etc/GMT] PHP Fatal error:  Class 'user' not found in /home/lrtlogistics/public_html/billing/index.php on line 9
+[12-May-2020 21:14:51 Etc/GMT] PHP Fatal error:  Class 'user' not found in /home/lrtlogistics/public_html/billing/index.php on line 9
+[12-May-2020 21:14:51 Etc/GMT] PHP Fatal error:  Class 'user' not found in /home/lrtlogistics/public_html/billing/index.php on line 9
+[13-May-2020 04:10:03 Etc/GMT] PHP Fatal error:  Class 'user' not found in /home/lrtlogistics/public_html/billing/index.php on line 9
+[13-May-2020 04:10:03 Etc/GMT] PHP Fatal error:  Class 'user' not found in /home/lrtlogistics/public_html/billing/index.php on line 9
+[13-May-2020 04:54:46 America/Chicago] PHP Fatal error:  Uncaught Error: Class 'user' not found in /home/lrtlogistics/public_html/billing/index.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/lrtlogistics/public_html/billing/index.php on line 9
+[13-May-2020 04:54:47 America/Chicago] PHP Fatal error:  Uncaught Error: Class 'user' not found in /home/lrtlogistics/public_html/billing/index.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/lrtlogistics/public_html/billing/index.php on line 9
+[13-May-2020 18:17:38 Asia/Kolkata] PHP Warning:  mysql_connect(): Access denied for user 'lrtlogistics'@'localhost' (using password: YES) in /home/lrtlogistics/public_html/billing/Database/clsdatabase.php on line 13
+[13-May-2020 12:48:29 Etc/GMT] PHP Fatal error:  Class 'database' not found in /home/lrtlogistics/public_html/billing/Database/clsuser.php on line 4
+[13-May-2020 18:18:58 Asia/Kolkata] PHP Warning:  mysql_connect(): Access denied for user 'lrtlogis_billing'@'localhost' (using password: NO) in /home/lrtlogistics/public_html/billing/Database/clsdatabase.php on line 13
+[13-May-2020 18:20:29 Asia/Kolkata] PHP Warning:  mysql_connect(): Access denied for user 'root'@'localhost' (using password: YES) in /home/lrtlogistics/public_html/billing/Database/clsdatabase.php on line 13
+[13-May-2020 08:01:14 America/Chicago] PHP Deprecated:  Methods with the same name as their class will not be constructors in a future version of PHP; user has a deprecated constructor in /home/lrtlogistics/public_html/billing/Database/clsuser.php on line 3
+[13-May-2020 08:01:14 America/Chicago] PHP Deprecated:  Methods with the same name as their class will not be constructors in a future version of PHP; database has a deprecated constructor in /home/lrtlogistics/public_html/billing/Database/clsdatabase.php on line 9
+[13-May-2020 18:31:14 Asia/Kolkata] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_connect() in /home/lrtlogistics/public_html/billing/Database/clsdatabase.php:13
+Stack trace:
+#0 /home/lrtlogistics/public_html/billing/Database/clsuser.php(9): database->database()
+#1 /home/lrtlogistics/public_html/billing/index.php(9): user->user()
+#2 {main}
+  thrown in /home/lrtlogistics/public_html/billing/Database/clsdatabase.php on line 13
+[13-May-2020 19:50:02 Asia/Kolkata] PHP Warning:  mysql_connect(): Access denied for user 'lrtlogis_demo'@'localhost' (using password: YES) in /home/lrtlogistics/public_html/billing/Database/clsdatabase.php on line 13
+[13-May-2020 14:22:47 Etc/GMT] PHP Warning:  session_destroy(): Trying to destroy uninitialized session in /home/lrtlogistics/public_html/billing/logout.php on line 3
+[13-May-2020 14:23:14 Etc/GMT] PHP Warning:  session_destroy(): Trying to destroy uninitialized session in /home/lrtlogistics/public_html/billing/logout.php on line 3
+[13-May-2020 14:23:27 Etc/GMT] PHP Warning:  session_destroy(): Trying to destroy uninitialized session in /home/lrtlogistics/public_html/billing/logout.php on line 3
+[13-May-2020 14:24:49 Etc/GMT] PHP Warning:  session_destroy(): Trying to destroy uninitialized session in /home/lrtlogistics/public_html/billing/logout.php on line 3
+[13-May-2020 14:46:33 Etc/GMT] PHP Fatal error:  Class 'user' not found in /home/lrtlogistics/public_html/billing/add-lorry.php on line 4
+[13-May-2020 14:48:17 Etc/GMT] PHP Warning:  session_destroy(): Trying to destroy uninitialized session in /home/lrtlogistics/public_html/billing/logout.php on line 3
+[13-May-2020 14:49:13 Etc/GMT] PHP Warning:  session_destroy(): Trying to destroy uninitialized session in /home/lrtlogistics/public_html/billing/logout.php on line 3
+[13-May-2020 15:00:35 Etc/GMT] PHP Warning:  session_destroy(): Trying to destroy uninitialized session in /home/lrtlogistics/public_html/billing/logout.php on line 3
+[18-May-2020 06:12:30 Etc/GMT] PHP Warning:  session_destroy(): Trying to destroy uninitialized session in /home/lrtlogistics/public_html/billing/logout.php on line 3
+[23-May-2020 07:25:29 Etc/GMT] PHP Warning:  session_destroy(): Trying to destroy uninitialized session in /home/lrtlogistics/public_html/billing/logout.php on line 3
+[23-May-2020 16:18:57 Asia/Kolkata] PHP Fatal error:  Call to undefined method user::select_city() in /home/lrtlogistics/public_html/billing/city_details.php on line 15
+[23-May-2020 16:19:04 Asia/Kolkata] PHP Fatal error:  Call to undefined method user::select_city() in /home/lrtlogistics/public_html/billing/city_details.php on line 15
+[25-May-2020 12:28:23 Etc/GMT] PHP Warning:  session_destroy(): Trying to destroy uninitialized session in /home/lrtlogistics/public_html/billing/logout.php on line 3
+[25-May-2020 12:29:18 Etc/GMT] PHP Warning:  session_destroy(): Trying to destroy uninitialized session in /home/lrtlogistics/public_html/billing/logout.php on line 3
+[25-May-2020 12:32:06 Etc/GMT] PHP Warning:  session_destroy(): Trying to destroy uninitialized session in /home/lrtlogistics/public_html/billing/logout.php on line 3
+[25-May-2020 18:25:55 Asia/Kolkata] PHP Fatal error:  Call to undefined method user::getinvoicedetails() in /home/lrtlogistics/public_html/billing/add-invoice.php on line 8
+[25-May-2020 18:26:13 Asia/Kolkata] PHP Fatal error:  Call to undefined method user::getinvoicedetails() in /home/lrtlogistics/public_html/billing/add-invoice.php on line 8
+[25-May-2020 18:34:16 Asia/Kolkata] PHP Fatal error:  Call to undefined method user::getlno() in /home/lrtlogistics/public_html/billing/add-invoice.php on line 13
+[25-May-2020 18:35:48 Asia/Kolkata] PHP Fatal error:  Call to undefined method user::getname() in /home/lrtlogistics/public_html/billing/add-invoice.php on line 14
+[25-May-2020 18:51:51 Asia/Kolkata] PHP Fatal error:  Call to undefined method user::select_invoice_details() in /home/lrtlogistics/public_html/billing/add-invoice.php on line 23
+[25-May-2020 14:23:16 Etc/GMT] PHP Fatal error:  Class 'user' not found in /home/lrtlogistics/public_html/billing/add-invoice.php on line 4
+[25-May-2020 15:05:04 Etc/GMT] PHP Warning:  session_destroy(): Trying to destroy uninitialized session in /home/lrtlogistics/public_html/billing/logout.php on line 3
+[26-May-2020 05:18:03 Etc/GMT] PHP Warning:  session_destroy(): Trying to destroy uninitialized session in /home/lrtlogistics/public_html/billing/logout.php on line 3
+[26-May-2020 05:18:30 Etc/GMT] PHP Warning:  session_destroy(): Trying to destroy uninitialized session in /home/lrtlogistics/public_html/billing/logout.php on line 3
+[27-May-2020 14:29:12 Etc/GMT] PHP Warning:  session_destroy(): Trying to destroy uninitialized session in /home/lrtlogistics/public_html/billing/logout.php on line 3
+[27-May-2020 14:29:37 Etc/GMT] PHP Warning:  session_destroy(): Trying to destroy uninitialized session in /home/lrtlogistics/public_html/billing/logout.php on line 3
+[27-May-2020 14:30:34 Etc/GMT] PHP Warning:  session_destroy(): Trying to destroy uninitialized session in /home/lrtlogistics/public_html/billing/logout.php on line 3
+[27-May-2020 14:31:01 Etc/GMT] PHP Warning:  session_destroy(): Trying to destroy uninitialized session in /home/lrtlogistics/public_html/billing/logout.php on line 3
+[27-May-2020 14:31:21 Etc/GMT] PHP Warning:  session_destroy(): Trying to destroy uninitialized session in /home/lrtlogistics/public_html/billing/logout.php on line 3
+[28-May-2020 06:42:52 Etc/GMT] PHP Fatal error:  Cannot use [] for reading in /home/lrtlogistics/public_html/billing/assign-invoice.php on line 76
+[28-May-2020 12:20:01 Asia/Kolkata] PHP Fatal error:  Maximum execution time of 30 seconds exceeded in /home/lrtlogistics/public_html/billing/assign-invoice.php on line 78
+[28-May-2020 12:20:46 Asia/Kolkata] PHP Fatal error:  Maximum execution time of 30 seconds exceeded in /home/lrtlogistics/public_html/billing/assign-invoice.php on line 78
+[28-May-2020 06:56:51 Etc/GMT] PHP Parse error:  syntax error, unexpected '=' in /home/lrtlogistics/public_html/billing/assign-invoice.php on line 77
+[28-May-2020 06:57:18 Etc/GMT] PHP Parse error:  syntax error, unexpected '=' in /home/lrtlogistics/public_html/billing/assign-invoice.php on line 77
+[28-May-2020 06:57:18 Etc/GMT] PHP Parse error:  syntax error, unexpected '=' in /home/lrtlogistics/public_html/billing/assign-invoice.php on line 77
+[28-May-2020 06:57:36 Etc/GMT] PHP Parse error:  syntax error, unexpected '=' in /home/lrtlogistics/public_html/billing/assign-invoice.php on line 77
+[29-May-2020 06:22:23 Etc/GMT] PHP Warning:  session_destroy(): Trying to destroy uninitialized session in /home/lrtlogistics/public_html/billing/logout.php on line 3
+[30-May-2020 10:53:42 Etc/GMT] PHP Warning:  session_destroy(): Trying to destroy uninitialized session in /home/lrtlogistics/public_html/billing/logout.php on line 3
+[30-May-2020 11:12:00 Etc/GMT] PHP Parse error:  syntax error, unexpected '$id' (T_VARIABLE), expecting ',' or ';' in /home/lrtlogistics/public_html/billing/assigned-invoice.php on line 17
+[30-May-2020 20:10:19 Asia/Kolkata] PHP Warning:  mysql_fetch_assoc() expects parameter 1 to be resource, null given in /home/lrtlogistics/public_html/billing/printaccount.php on line 6
+[30-May-2020 20:10:19 Asia/Kolkata] PHP Warning:  mysql_num_rows() expects parameter 1 to be resource, null given in /home/lrtlogistics/public_html/billing/printaccount.php on line 77
+[30-May-2020 20:10:19 Asia/Kolkata] PHP Warning:  mysql_fetch_assoc() expects parameter 1 to be resource, null given in /home/lrtlogistics/public_html/billing/printaccount.php on line 111
+[30-May-2020 20:10:44 Asia/Kolkata] PHP Warning:  mysql_fetch_assoc() expects parameter 1 to be resource, boolean given in /home/lrtlogistics/public_html/billing/print_cashstatus.php on line 9
+[30-May-2020 20:10:44 Asia/Kolkata] PHP Warning:  mysql_fetch_array() expects parameter 1 to be resource, boolean given in /home/lrtlogistics/public_html/billing/print_cashstatus.php on line 22
+[30-May-2020 20:10:44 Asia/Kolkata] PHP Warning:  mysql_fetch_array() expects parameter 1 to be resource, boolean given in /home/lrtlogistics/public_html/billing/print_cashstatus.php on line 27
+[30-May-2020 20:10:44 Asia/Kolkata] PHP Warning:  mysql_num_rows() expects parameter 1 to be resource, boolean given in /home/lrtlogistics/public_html/billing/print_cashstatus.php on line 115
+[01-Jun-2020 07:37:13 Etc/GMT] PHP Warning:  session_destroy(): Trying to destroy uninitialized session in /home/lrtlogistics/public_html/billing/logout.php on line 3
+[01-Jun-2020 16:35:40 Asia/Kolkata] PHP Warning:  mysql_fetch_assoc() expects parameter 1 to be resource, boolean given in /home/lrtlogistics/public_html/billing/print_invoice.php on line 7
+[01-Jun-2020 16:36:24 Asia/Kolkata] PHP Warning:  mysql_fetch_assoc() expects parameter 1 to be resource, boolean given in /home/lrtlogistics/public_html/billing/print_invoice.php on line 7
+[01-Jun-2020 16:36:50 Asia/Kolkata] PHP Warning:  mysql_fetch_assoc() expects parameter 1 to be resource, boolean given in /home/lrtlogistics/public_html/billing/print_invoice.php on line 7
+[01-Jun-2020 16:48:14 Asia/Kolkata] PHP Warning:  mysql_fetch_assoc() expects parameter 1 to be resource, null given in /home/lrtlogistics/public_html/billing/printaccount.php on line 6
+[01-Jun-2020 16:48:14 Asia/Kolkata] PHP Warning:  mysql_num_rows() expects parameter 1 to be resource, null given in /home/lrtlogistics/public_html/billing/printaccount.php on line 77
+[01-Jun-2020 16:48:14 Asia/Kolkata] PHP Warning:  mysql_fetch_assoc() expects parameter 1 to be resource, null given in /home/lrtlogistics/public_html/billing/printaccount.php on line 111
+[01-Jun-2020 16:49:09 Asia/Kolkata] PHP Warning:  mysql_fetch_assoc() expects parameter 1 to be resource, null given in /home/lrtlogistics/public_html/billing/printaccount.php on line 6
+[01-Jun-2020 16:49:10 Asia/Kolkata] PHP Warning:  mysql_num_rows() expects parameter 1 to be resource, null given in /home/lrtlogistics/public_html/billing/printaccount.php on line 77
+[01-Jun-2020 16:49:10 Asia/Kolkata] PHP Warning:  mysql_fetch_assoc() expects parameter 1 to be resource, null given in /home/lrtlogistics/public_html/billing/printaccount.php on line 111
+[01-Jun-2020 12:56:01 Etc/GMT] PHP Parse error:  syntax error, unexpected end of file in /home/lrtlogistics/public_html/billing/print_invoice.php on line 144
+[01-Jun-2020 18:42:33 Asia/Kolkata] PHP Warning:  date_format() expects parameter 1 to be DateTimeInterface, string given in /home/lrtlogistics/public_html/billing/print_invoice.php on line 55
+[01-Jun-2020 18:43:00 Asia/Kolkata] PHP Warning:  date_format() expects parameter 1 to be DateTimeInterface, string given in /home/lrtlogistics/public_html/billing/print_invoice.php on line 55
+[01-Jun-2020 18:43:52 Asia/Kolkata] PHP Warning:  date_format() expects parameter 1 to be DateTimeInterface, string given in /home/lrtlogistics/public_html/billing/print_invoice.php on line 37
+[01-Jun-2020 19:23:11 Asia/Kolkata] PHP Fatal error:  Call to undefined function convert() in /home/lrtlogistics/public_html/billing/print_invoice.php on line 63
+[01-Jun-2020 19:24:32 Asia/Kolkata] PHP Fatal error:  Call to undefined function int() in /home/lrtlogistics/public_html/billing/print_invoice.php on line 63
+[01-Jun-2020 19:24:37 Asia/Kolkata] PHP Fatal error:  Call to undefined function int() in /home/lrtlogistics/public_html/billing/print_invoice.php on line 63
+[01-Jun-2020 19:24:59 Asia/Kolkata] PHP Fatal error:  Call to undefined function int() in /home/lrtlogistics/public_html/billing/print_invoice.php on line 20
+[03-Jun-2020 10:52:32 Etc/GMT] PHP Warning:  session_destroy(): Trying to destroy uninitialized session in /home/lrtlogistics/public_html/billing/logout.php on line 3
+[03-Jun-2020 10:52:56 Etc/GMT] PHP Warning:  session_destroy(): Trying to destroy uninitialized session in /home/lrtlogistics/public_html/billing/logout.php on line 3
+[03-Jun-2020 11:14:15 Etc/GMT] PHP Parse error:  syntax error, unexpected end of file in /home/lrtlogistics/public_html/billing/header.php on line 169
+[03-Jun-2020 11:15:54 Etc/GMT] PHP Warning:  session_destroy(): Trying to destroy uninitialized session in /home/lrtlogistics/public_html/billing/logout.php on line 3
+[03-Jun-2020 11:21:51 Etc/GMT] PHP Warning:  session_destroy(): Trying to destroy uninitialized session in /home/lrtlogistics/public_html/billing/logout.php on line 3
+[03-Jun-2020 12:01:25 Etc/GMT] PHP Warning:  session_destroy(): Trying to destroy uninitialized session in /home/lrtlogistics/public_html/billing/logout.php on line 3
+[03-Jun-2020 12:47:39 Etc/GMT] PHP Warning:  session_destroy(): Trying to destroy uninitialized session in /home/lrtlogistics/public_html/billing/logout.php on line 3
+[03-Jun-2020 13:34:02 Etc/GMT] PHP Warning:  session_destroy(): Trying to destroy uninitialized session in /home/lrtlogistics/public_html/billing/logout.php on line 3
+[03-Jun-2020 19:51:06 Asia/Kolkata] PHP Fatal error:  Call to undefined method user::getdelistockbylrno() in /home/lrtlogistics/public_html/billing/statuslrno.php on line 11
+[03-Jun-2020 15:38:06 Etc/GMT] PHP Parse error:  syntax error, unexpected end of file in /home/lrtlogistics/public_html/billing/statuslrno.php on line 127
+[04-Jun-2020 08:51:52 Etc/GMT] PHP Warning:  session_destroy(): Trying to destroy uninitialized session in /home/lrtlogistics/public_html/billing/logout.php on line 3
+[04-Jun-2020 08:55:32 Etc/GMT] PHP Warning:  session_destroy(): Trying to destroy uninitialized session in /home/lrtlogistics/public_html/billing/logout.php on line 3
+[04-Jun-2020 09:31:03 Etc/GMT] PHP Warning:  session_destroy(): Trying to destroy uninitialized session in /home/lrtlogistics/public_html/billing/logout.php on line 3
+[04-Jun-2020 09:31:12 Etc/GMT] PHP Warning:  session_destroy(): Trying to destroy uninitialized session in /home/lrtlogistics/public_html/billing/logout.php on line 3
+[04-Jun-2020 09:53:31 Etc/GMT] PHP Warning:  session_destroy(): Trying to destroy uninitialized session in /home/lrtlogistics/public_html/billing/logout.php on line 3
+[05-Jun-2020 06:30:46 Etc/GMT] PHP Warning:  session_destroy(): Trying to destroy uninitialized session in /home/lrtlogistics/public_html/billing/logout.php on line 3
+[05-Jun-2020 06:31:48 Etc/GMT] PHP Warning:  session_destroy(): Trying to destroy uninitialized session in /home/lrtlogistics/public_html/billing/logout.php on line 3
+[05-Jun-2020 06:32:00 Etc/GMT] PHP Warning:  session_destroy(): Trying to destroy uninitialized session in /home/lrtlogistics/public_html/billing/logout.php on line 3
+[05-Jun-2020 06:32:23 Etc/GMT] PHP Warning:  session_destroy(): Trying to destroy uninitialized session in /home/lrtlogistics/public_html/billing/logout.php on line 3
+[05-Jun-2020 06:32:33 Etc/GMT] PHP Warning:  session_destroy(): Trying to destroy uninitialized session in /home/lrtlogistics/public_html/billing/logout.php on line 3
+[05-Jun-2020 06:33:36 Etc/GMT] PHP Warning:  session_destroy(): Trying to destroy uninitialized session in /home/lrtlogistics/public_html/billing/logout.php on line 3
+[05-Jun-2020 06:50:28 Etc/GMT] PHP Warning:  session_destroy(): Trying to destroy uninitialized session in /home/lrtlogistics/public_html/billing/logout.php on line 3
+[05-Jun-2020 06:52:29 Etc/GMT] PHP Warning:  session_destroy(): Trying to destroy uninitialized session in /home/lrtlogistics/public_html/billing/logout.php on line 3
+[05-Jun-2020 07:49:48 Etc/GMT] PHP Warning:  session_destroy(): Trying to destroy uninitialized session in /home/lrtlogistics/public_html/billing/logout.php on line 3
+[05-Jun-2020 18:48:53 Asia/Kolkata] PHP Warning:  mysql_fetch_assoc() expects parameter 1 to be resource, boolean given in /home/lrtlogistics/public_html/billing/print_invoice.php on line 7
+[05-Jun-2020 18:49:10 Asia/Kolkata] PHP Warning:  mysql_fetch_assoc() expects parameter 1 to be resource, boolean given in /home/lrtlogistics/public_html/billing/print_invoice.php on line 7
+[05-Jun-2020 18:51:19 Asia/Kolkata] PHP Warning:  mysql_fetch_assoc() expects parameter 1 to be resource, boolean given in /home/lrtlogistics/public_html/billing/print_invoice.php on line 7
+[05-Jun-2020 18:52:40 Asia/Kolkata] PHP Warning:  mysql_fetch_assoc() expects parameter 1 to be resource, boolean given in /home/lrtlogistics/public_html/billing/print_invoice.php on line 7
+[05-Jun-2020 18:53:00 Asia/Kolkata] PHP Warning:  mysql_fetch_assoc() expects parameter 1 to be resource, boolean given in /home/lrtlogistics/public_html/billing/print_invoice.php on line 7
+[05-Jun-2020 18:53:01 Asia/Kolkata] PHP Warning:  mysql_fetch_assoc() expects parameter 1 to be resource, boolean given in /home/lrtlogistics/public_html/billing/print_invoice.php on line 7
+[05-Jun-2020 18:53:43 Asia/Kolkata] PHP Warning:  mysql_fetch_assoc() expects parameter 1 to be resource, boolean given in /home/lrtlogistics/public_html/billing/print_invoice.php on line 7
+[05-Jun-2020 19:01:23 Asia/Kolkata] PHP Warning:  mysql_fetch_assoc() expects parameter 1 to be resource, boolean given in /home/lrtlogistics/public_html/billing/print_invoice.php on line 7
+[09-Jun-2020 04:57:01 Etc/GMT] PHP Warning:  session_destroy(): Trying to destroy uninitialized session in /home/lrtlogistics/public_html/billing/logout.php on line 3
+[09-Jun-2020 04:59:12 Etc/GMT] PHP Warning:  session_destroy(): Trying to destroy uninitialized session in /home/lrtlogistics/public_html/billing/logout.php on line 3
+[09-Jun-2020 05:10:32 Etc/GMT] PHP Warning:  session_destroy(): Trying to destroy uninitialized session in /home/lrtlogistics/public_html/billing/logout.php on line 3
+[09-Jun-2020 06:10:30 Etc/GMT] PHP Warning:  session_destroy(): Trying to destroy uninitialized session in /home/lrtlogistics/public_html/billing/logout.php on line 3
+[09-Jun-2020 06:41:06 Etc/GMT] PHP Warning:  session_destroy(): Trying to destroy uninitialized session in /home/lrtlogistics/public_html/billing/logout.php on line 3
+[09-Jun-2020 06:45:54 Etc/GMT] PHP Warning:  session_destroy(): Trying to destroy uninitialized session in /home/lrtlogistics/public_html/billing/logout.php on line 3
+[09-Jun-2020 07:29:04 Etc/GMT] PHP Warning:  session_destroy(): Trying to destroy uninitialized session in /home/lrtlogistics/public_html/billing/logout.php on line 3
+[09-Jun-2020 07:46:40 Etc/GMT] PHP Warning:  session_destroy(): Trying to destroy uninitialized session in /home/lrtlogistics/public_html/billing/logout.php on line 3
+[09-Jun-2020 13:42:52 Asia/Kolkata] PHP Fatal error:  Allowed memory size of 268435456 bytes exhausted (tried to allocate 267649024 bytes) in /home/lrtlogistics/public_html/billing/cityrates.php on line 41
+[09-Jun-2020 13:43:21 Asia/Kolkata] PHP Fatal error:  Allowed memory size of 268435456 bytes exhausted (tried to allocate 267649024 bytes) in /home/lrtlogistics/public_html/billing/cityrates.php on line 41
+[09-Jun-2020 13:44:41 Asia/Kolkata] PHP Fatal error:  Allowed memory size of 268435456 bytes exhausted (tried to allocate 267649024 bytes) in /home/lrtlogistics/public_html/billing/cityrates.php on line 41
+[09-Jun-2020 08:56:52 Etc/GMT] PHP Parse error:  syntax error, unexpected end of file in /home/lrtlogistics/public_html/billing/cityrates.php on line 81
+[09-Jun-2020 10:09:11 Etc/GMT] PHP Parse error:  syntax error, unexpected 'else' (T_ELSE) in /home/lrtlogistics/public_html/billing/cityrates.php on line 49
+[09-Jun-2020 11:20:04 Etc/GMT] PHP Warning:  session_destroy(): Trying to destroy uninitialized session in /home/lrtlogistics/public_html/billing/logout.php on line 3
+[09-Jun-2020 11:20:28 Etc/GMT] PHP Warning:  session_destroy(): Trying to destroy uninitialized session in /home/lrtlogistics/public_html/billing/logout.php on line 3
+[10-Jun-2020 06:38:38 Etc/GMT] PHP Warning:  session_destroy(): Trying to destroy uninitialized session in /home/lrtlogistics/public_html/billing/logout.php on line 3
+[10-Jun-2020 06:45:50 Etc/GMT] PHP Warning:  session_destroy(): Trying to destroy uninitialized session in /home/lrtlogistics/public_html/billing/logout.php on line 3
+[10-Jun-2020 06:46:47 Etc/GMT] PHP Warning:  session_destroy(): Trying to destroy uninitialized session in /home/lrtlogistics/public_html/billing/logout.php on line 3
+[10-Jun-2020 08:59:46 Etc/GMT] PHP Warning:  session_destroy(): Trying to destroy uninitialized session in /home/lrtlogistics/public_html/billing/logout.php on line 3
+[10-Jun-2020 09:00:59 Etc/GMT] PHP Warning:  session_destroy(): Trying to destroy uninitialized session in /home/lrtlogistics/public_html/billing/logout.php on line 3
+[10-Jun-2020 10:48:57 Etc/GMT] PHP Warning:  session_destroy(): Trying to destroy uninitialized session in /home/lrtlogistics/public_html/billing/logout.php on line 3
+[11-Jun-2020 07:13:09 Etc/GMT] PHP Warning:  mysql_fetch_array() expects parameter 1 to be resource, boolean given in /home/lrtlogistics/public_html/billing/fetch.php on line 10
+[11-Jun-2020 07:13:10 Etc/GMT] PHP Warning:  mysql_fetch_array() expects parameter 1 to be resource, boolean given in /home/lrtlogistics/public_html/billing/fetch.php on line 10
+[11-Jun-2020 07:13:14 Etc/GMT] PHP Warning:  mysql_fetch_array() expects parameter 1 to be resource, boolean given in /home/lrtlogistics/public_html/billing/fetch.php on line 10
+[11-Jun-2020 07:13:15 Etc/GMT] PHP Warning:  mysql_fetch_array() expects parameter 1 to be resource, boolean given in /home/lrtlogistics/public_html/billing/fetch.php on line 10
+[11-Jun-2020 07:13:15 Etc/GMT] PHP Warning:  mysql_fetch_array() expects parameter 1 to be resource, boolean given in /home/lrtlogistics/public_html/billing/fetch.php on line 10
+[11-Jun-2020 07:13:16 Etc/GMT] PHP Warning:  mysql_fetch_array() expects parameter 1 to be resource, boolean given in /home/lrtlogistics/public_html/billing/fetch.php on line 10
+[11-Jun-2020 07:13:17 Etc/GMT] PHP Warning:  mysql_fetch_array() expects parameter 1 to be resource, boolean given in /home/lrtlogistics/public_html/billing/fetch.php on line 10
+[11-Jun-2020 07:13:18 Etc/GMT] PHP Warning:  mysql_fetch_array() expects parameter 1 to be resource, boolean given in /home/lrtlogistics/public_html/billing/fetch.php on line 10
+[11-Jun-2020 07:13:20 Etc/GMT] PHP Warning:  mysql_fetch_array() expects parameter 1 to be resource, boolean given in /home/lrtlogistics/public_html/billing/fetch.php on line 10
+[11-Jun-2020 07:13:20 Etc/GMT] PHP Warning:  mysql_fetch_array() expects parameter 1 to be resource, boolean given in /home/lrtlogistics/public_html/billing/fetch.php on line 10
+[11-Jun-2020 07:13:21 Etc/GMT] PHP Warning:  mysql_fetch_array() expects parameter 1 to be resource, boolean given in /home/lrtlogistics/public_html/billing/fetch.php on line 10
+[11-Jun-2020 07:13:21 Etc/GMT] PHP Warning:  mysql_fetch_array() expects parameter 1 to be resource, boolean given in /home/lrtlogistics/public_html/billing/fetch.php on line 10
+[11-Jun-2020 07:14:11 Etc/GMT] PHP Warning:  mysql_fetch_array() expects parameter 1 to be resource, boolean given in /home/lrtlogistics/public_html/billing/fetch.php on line 10
+[11-Jun-2020 07:14:23 Etc/GMT] PHP Warning:  mysql_fetch_array() expects parameter 1 to be resource, boolean given in /home/lrtlogistics/public_html/billing/fetch.php on line 10
+[11-Jun-2020 07:14:24 Etc/GMT] PHP Warning:  mysql_fetch_array() expects parameter 1 to be resource, boolean given in /home/lrtlogistics/public_html/billing/fetch.php on line 10
+[11-Jun-2020 07:14:41 Etc/GMT] PHP Warning:  mysql_fetch_array() expects parameter 1 to be resource, boolean given in /home/lrtlogistics/public_html/billing/fetch.php on line 10
+[11-Jun-2020 07:14:43 Etc/GMT] PHP Warning:  mysql_fetch_array() expects parameter 1 to be resource, boolean given in /home/lrtlogistics/public_html/billing/fetch.php on line 10
+[11-Jun-2020 07:14:45 Etc/GMT] PHP Warning:  mysql_fetch_array() expects parameter 1 to be resource, boolean given in /home/lrtlogistics/public_html/billing/fetch.php on line 10
+[11-Jun-2020 08:07:55 Etc/GMT] PHP Warning:  session_destroy(): Trying to destroy uninitialized session in /home/lrtlogistics/public_html/billing/logout.php on line 3
+[11-Jun-2020 08:12:49 Etc/GMT] PHP Warning:  session_destroy(): Trying to destroy uninitialized session in /home/lrtlogistics/public_html/billing/logout.php on line 3
+[11-Jun-2020 08:17:28 Etc/GMT] PHP Warning:  session_destroy(): Trying to destroy uninitialized session in /home/lrtlogistics/public_html/billing/logout.php on line 3
+[11-Jun-2020 08:58:13 Etc/GMT] PHP Warning:  mysqli_fetch_array() expects parameter 1 to be mysqli_result, null given in /home/lrtlogistics/public_html/billing/ed.php on line 36
+[11-Jun-2020 08:58:13 Etc/GMT] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, resource given in /home/lrtlogistics/public_html/billing/ed.php on line 97
+[11-Jun-2020 08:58:13 Etc/GMT] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, null given in /home/lrtlogistics/public_html/billing/ed.php on line 98
+[11-Jun-2020 09:00:48 Etc/GMT] PHP Warning:  mysql_fetch_array() expects parameter 1 to be resource, boolean given in /home/lrtlogistics/public_html/billing/fetch.php on line 10
+[11-Jun-2020 09:00:49 Etc/GMT] PHP Warning:  mysql_fetch_array() expects parameter 1 to be resource, boolean given in /home/lrtlogistics/public_html/billing/fetch.php on line 10
+[11-Jun-2020 09:00:50 Etc/GMT] PHP Warning:  mysql_fetch_array() expects parameter 1 to be resource, boolean given in /home/lrtlogistics/public_html/billing/fetch.php on line 10
+[11-Jun-2020 09:03:08 Etc/GMT] PHP Warning:  mysql_fetch_array() expects parameter 1 to be resource, boolean given in /home/lrtlogistics/public_html/billing/fetch.php on line 10
+[11-Jun-2020 09:03:09 Etc/GMT] PHP Warning:  mysql_fetch_array() expects parameter 1 to be resource, boolean given in /home/lrtlogistics/public_html/billing/fetch.php on line 10
+[11-Jun-2020 09:03:10 Etc/GMT] PHP Warning:  mysql_fetch_array() expects parameter 1 to be resource, boolean given in /home/lrtlogistics/public_html/billing/fetch.php on line 10
+[11-Jun-2020 09:03:10 Etc/GMT] PHP Warning:  mysql_fetch_array() expects parameter 1 to be resource, boolean given in /home/lrtlogistics/public_html/billing/fetch.php on line 10
+[11-Jun-2020 09:03:11 Etc/GMT] PHP Warning:  mysql_fetch_array() expects parameter 1 to be resource, boolean given in /home/lrtlogistics/public_html/billing/fetch.php on line 10
+[11-Jun-2020 09:03:11 Etc/GMT] PHP Warning:  mysql_fetch_array() expects parameter 1 to be resource, boolean given in /home/lrtlogistics/public_html/billing/fetch.php on line 10
+[11-Jun-2020 09:03:11 Etc/GMT] PHP Warning:  mysql_fetch_array() expects parameter 1 to be resource, boolean given in /home/lrtlogistics/public_html/billing/fetch.php on line 10
+[11-Jun-2020 09:03:11 Etc/GMT] PHP Warning:  mysql_fetch_array() expects parameter 1 to be resource, boolean given in /home/lrtlogistics/public_html/billing/fetch.php on line 10
+[11-Jun-2020 09:03:11 Etc/GMT] PHP Warning:  mysql_fetch_array() expects parameter 1 to be resource, boolean given in /home/lrtlogistics/public_html/billing/fetch.php on line 10
+[11-Jun-2020 09:03:12 Etc/GMT] PHP Warning:  mysql_fetch_array() expects parameter 1 to be resource, boolean given in /home/lrtlogistics/public_html/billing/fetch.php on line 10
+[11-Jun-2020 09:03:46 Etc/GMT] PHP Warning:  mysql_fetch_array() expects parameter 1 to be resource, boolean given in /home/lrtlogistics/public_html/billing/fetch.php on line 10
+[11-Jun-2020 09:03:48 Etc/GMT] PHP Warning:  mysql_fetch_array() expects parameter 1 to be resource, boolean given in /home/lrtlogistics/public_html/billing/fetch.php on line 10
+[11-Jun-2020 09:03:49 Etc/GMT] PHP Warning:  mysql_fetch_array() expects parameter 1 to be resource, boolean given in /home/lrtlogistics/public_html/billing/fetch.php on line 10
+[11-Jun-2020 09:03:59 Etc/GMT] PHP Warning:  mysql_fetch_array() expects parameter 1 to be resource, boolean given in /home/lrtlogistics/public_html/billing/fetch.php on line 10
+[11-Jun-2020 09:03:59 Etc/GMT] PHP Warning:  mysql_fetch_array() expects parameter 1 to be resource, boolean given in /home/lrtlogistics/public_html/billing/fetch.php on line 10
+[11-Jun-2020 09:04:00 Etc/GMT] PHP Warning:  mysql_fetch_array() expects parameter 1 to be resource, boolean given in /home/lrtlogistics/public_html/billing/fetch.php on line 10
+[11-Jun-2020 09:04:04 Etc/GMT] PHP Warning:  mysql_fetch_array() expects parameter 1 to be resource, boolean given in /home/lrtlogistics/public_html/billing/fetch.php on line 10
+[11-Jun-2020 09:04:06 Etc/GMT] PHP Warning:  mysql_fetch_array() expects parameter 1 to be resource, boolean given in /home/lrtlogistics/public_html/billing/fetch.php on line 10
+[11-Jun-2020 09:04:06 Etc/GMT] PHP Warning:  mysql_fetch_array() expects parameter 1 to be resource, boolean given in /home/lrtlogistics/public_html/billing/fetch.php on line 10
+[11-Jun-2020 09:04:21 Etc/GMT] PHP Warning:  mysql_fetch_array() expects parameter 1 to be resource, boolean given in /home/lrtlogistics/public_html/billing/fetch.php on line 10
+[11-Jun-2020 09:04:22 Etc/GMT] PHP Warning:  mysql_fetch_array() expects parameter 1 to be resource, boolean given in /home/lrtlogistics/public_html/billing/fetch.php on line 10
+[11-Jun-2020 09:05:52 Etc/GMT] PHP Warning:  mysql_fetch_array() expects parameter 1 to be resource, boolean given in /home/lrtlogistics/public_html/billing/fetch.php on line 10
+[11-Jun-2020 09:05:53 Etc/GMT] PHP Warning:  mysql_fetch_array() expects parameter 1 to be resource, boolean given in /home/lrtlogistics/public_html/billing/fetch.php on line 10
+[11-Jun-2020 09:05:55 Etc/GMT] PHP Warning:  mysql_fetch_array() expects parameter 1 to be resource, boolean given in /home/lrtlogistics/public_html/billing/fetch.php on line 10
+[11-Jun-2020 09:05:55 Etc/GMT] PHP Warning:  mysql_fetch_array() expects parameter 1 to be resource, boolean given in /home/lrtlogistics/public_html/billing/fetch.php on line 10
+[11-Jun-2020 09:11:39 Etc/GMT] PHP Warning:  mysql_fetch_array() expects parameter 1 to be resource, boolean given in /home/lrtlogistics/public_html/billing/fetch.php on line 10
+[11-Jun-2020 09:11:39 Etc/GMT] PHP Warning:  mysql_fetch_array() expects parameter 1 to be resource, boolean given in /home/lrtlogistics/public_html/billing/fetch.php on line 10
+[11-Jun-2020 09:11:40 Etc/GMT] PHP Warning:  mysql_fetch_array() expects parameter 1 to be resource, boolean given in /home/lrtlogistics/public_html/billing/fetch.php on line 10
+[11-Jun-2020 09:13:00 Etc/GMT] PHP Warning:  mysql_fetch_array() expects parameter 1 to be resource, boolean given in /home/lrtlogistics/public_html/billing/fetch.php on line 10
+[11-Jun-2020 09:14:35 Etc/GMT] PHP Warning:  mysql_fetch_array() expects parameter 1 to be resource, boolean given in /home/lrtlogistics/public_html/billing/fetch.php on line 10
+[11-Jun-2020 09:14:36 Etc/GMT] PHP Warning:  mysql_fetch_array() expects parameter 1 to be resource, boolean given in /home/lrtlogistics/public_html/billing/fetch.php on line 10
+[11-Jun-2020 09:16:46 Etc/GMT] PHP Warning:  mysql_fetch_array() expects parameter 1 to be resource, boolean given in /home/lrtlogistics/public_html/billing/fetch.php on line 10
+[11-Jun-2020 09:16:47 Etc/GMT] PHP Warning:  mysql_fetch_array() expects parameter 1 to be resource, boolean given in /home/lrtlogistics/public_html/billing/fetch.php on line 10
+[11-Jun-2020 09:19:31 Etc/GMT] PHP Warning:  mysql_fetch_array() expects parameter 1 to be resource, boolean given in /home/lrtlogistics/public_html/billing/fetch.php on line 10
+[11-Jun-2020 09:19:31 Etc/GMT] PHP Warning:  mysql_fetch_array() expects parameter 1 to be resource, boolean given in /home/lrtlogistics/public_html/billing/fetch.php on line 10
+[11-Jun-2020 09:19:32 Etc/GMT] PHP Warning:  mysql_fetch_array() expects parameter 1 to be resource, boolean given in /home/lrtlogistics/public_html/billing/fetch.php on line 10
+[11-Jun-2020 09:19:44 Etc/GMT] PHP Warning:  mysql_fetch_array() expects parameter 1 to be resource, boolean given in /home/lrtlogistics/public_html/billing/ed.php on line 19
+[11-Jun-2020 09:20:44 Etc/GMT] PHP Warning:  mysql_fetch_array() expects parameter 1 to be resource, boolean given in /home/lrtlogistics/public_html/billing/ed.php on line 19
+[11-Jun-2020 09:43:39 Etc/GMT] PHP Warning:  require_once(clsuser.php): failed to open stream: No such file or directory in /home/lrtlogistics/public_html/billing/fetch.php on line 2
+[11-Jun-2020 09:43:39 Etc/GMT] PHP Fatal error:  require_once(): Failed opening required 'clsuser.php' (include_path='.:/usr/lib/php:/usr/local/lib/php') in /home/lrtlogistics/public_html/billing/fetch.php on line 2
+[11-Jun-2020 09:43:40 Etc/GMT] PHP Warning:  require_once(clsuser.php): failed to open stream: No such file or directory in /home/lrtlogistics/public_html/billing/fetch.php on line 2
+[11-Jun-2020 09:43:40 Etc/GMT] PHP Fatal error:  require_once(): Failed opening required 'clsuser.php' (include_path='.:/usr/lib/php:/usr/local/lib/php') in /home/lrtlogistics/public_html/billing/fetch.php on line 2
+[11-Jun-2020 09:43:59 Etc/GMT] PHP Warning:  require_once(clsuser.php): failed to open stream: No such file or directory in /home/lrtlogistics/public_html/billing/fetch.php on line 2
+[11-Jun-2020 09:43:59 Etc/GMT] PHP Fatal error:  require_once(): Failed opening required 'clsuser.php' (include_path='.:/usr/lib/php:/usr/local/lib/php') in /home/lrtlogistics/public_html/billing/fetch.php on line 2
+[11-Jun-2020 09:44:00 Etc/GMT] PHP Warning:  require_once(clsuser.php): failed to open stream: No such file or directory in /home/lrtlogistics/public_html/billing/fetch.php on line 2
+[11-Jun-2020 09:44:00 Etc/GMT] PHP Fatal error:  require_once(): Failed opening required 'clsuser.php' (include_path='.:/usr/lib/php:/usr/local/lib/php') in /home/lrtlogistics/public_html/billing/fetch.php on line 2
+[11-Jun-2020 09:44:01 Etc/GMT] PHP Warning:  require_once(clsuser.php): failed to open stream: No such file or directory in /home/lrtlogistics/public_html/billing/fetch.php on line 2
+[11-Jun-2020 09:44:01 Etc/GMT] PHP Warning:  require_once(clsuser.php): failed to open stream: No such file or directory in /home/lrtlogistics/public_html/billing/fetch.php on line 2
+[11-Jun-2020 09:44:01 Etc/GMT] PHP Fatal error:  require_once(): Failed opening required 'clsuser.php' (include_path='.:/usr/lib/php:/usr/local/lib/php') in /home/lrtlogistics/public_html/billing/fetch.php on line 2
+[11-Jun-2020 09:44:01 Etc/GMT] PHP Fatal error:  require_once(): Failed opening required 'clsuser.php' (include_path='.:/usr/lib/php:/usr/local/lib/php') in /home/lrtlogistics/public_html/billing/fetch.php on line 2
+[11-Jun-2020 09:44:02 Etc/GMT] PHP Warning:  require_once(clsuser.php): failed to open stream: No such file or directory in /home/lrtlogistics/public_html/billing/fetch.php on line 2
+[11-Jun-2020 09:44:02 Etc/GMT] PHP Fatal error:  require_once(): Failed opening required 'clsuser.php' (include_path='.:/usr/lib/php:/usr/local/lib/php') in /home/lrtlogistics/public_html/billing/fetch.php on line 2
+[11-Jun-2020 09:45:18 Etc/GMT] PHP Warning:  mysql_query() expects parameter 1 to be string, resource given in /home/lrtlogistics/public_html/billing/fetch.php on line 6
+[11-Jun-2020 09:45:18 Etc/GMT] PHP Warning:  mysql_fetch_array() expects parameter 1 to be resource, null given in /home/lrtlogistics/public_html/billing/fetch.php on line 7
+[11-Jun-2020 09:45:19 Etc/GMT] PHP Warning:  mysql_query() expects parameter 1 to be string, resource given in /home/lrtlogistics/public_html/billing/fetch.php on line 6
+[11-Jun-2020 09:45:19 Etc/GMT] PHP Warning:  mysql_fetch_array() expects parameter 1 to be resource, null given in /home/lrtlogistics/public_html/billing/fetch.php on line 7
+[11-Jun-2020 09:45:20 Etc/GMT] PHP Warning:  mysql_query() expects parameter 1 to be string, resource given in /home/lrtlogistics/public_html/billing/fetch.php on line 6
+[11-Jun-2020 09:45:20 Etc/GMT] PHP Warning:  mysql_fetch_array() expects parameter 1 to be resource, null given in /home/lrtlogistics/public_html/billing/fetch.php on line 7
+[11-Jun-2020 09:45:20 Etc/GMT] PHP Warning:  mysql_query() expects parameter 1 to be string, resource given in /home/lrtlogistics/public_html/billing/fetch.php on line 6
+[11-Jun-2020 09:45:20 Etc/GMT] PHP Warning:  mysql_fetch_array() expects parameter 1 to be resource, null given in /home/lrtlogistics/public_html/billing/fetch.php on line 7
+[11-Jun-2020 19:28:52 Asia/Kolkata] PHP Fatal error:  Maximum execution time of 30 seconds exceeded in /home/lrtlogistics/public_html/billing/add-user.php on line 153
+[11-Jun-2020 15:22:54 Etc/GMT] PHP Warning:  session_destroy(): Trying to destroy uninitialized session in /home/lrtlogistics/public_html/billing/logout.php on line 3
+[12-Jun-2020 06:01:04 Etc/GMT] PHP Warning:  session_destroy(): Trying to destroy uninitialized session in /home/lrtlogistics/public_html/billing/logout.php on line 3
+[12-Jun-2020 07:07:26 Etc/GMT] PHP Warning:  session_destroy(): Trying to destroy uninitialized session in /home/lrtlogistics/public_html/billing/logout.php on line 3
+[12-Jun-2020 07:14:34 Etc/GMT] PHP Warning:  session_destroy(): Trying to destroy uninitialized session in /home/lrtlogistics/public_html/billing/logout.php on line 3
+[12-Jun-2020 07:16:51 Etc/GMT] PHP Warning:  session_destroy(): Trying to destroy uninitialized session in /home/lrtlogistics/public_html/billing/logout.php on line 3
+[12-Jun-2020 15:19:19 Asia/Kolkata] PHP Fatal error:  Cannot redeclare callback() (previously declared in /home/lrtlogistics/public_html/billing/add-user.php:151) in /home/lrtlogistics/public_html/billing/add-user.php on line 151
+[12-Jun-2020 15:19:32 Asia/Kolkata] PHP Fatal error:  Cannot redeclare callback() (previously declared in /home/lrtlogistics/public_html/billing/add-user.php:151) in /home/lrtlogistics/public_html/billing/add-user.php on line 151
+[12-Jun-2020 12:52:08 Etc/GMT] PHP Warning:  session_destroy(): Trying to destroy uninitialized session in /home/lrtlogistics/public_html/billing/logout.php on line 3
+[12-Jun-2020 14:42:52 Etc/GMT] PHP Warning:  session_destroy(): Trying to destroy uninitialized session in /home/lrtlogistics/public_html/billing/logout.php on line 3
+[12-Jun-2020 14:45:12 Etc/GMT] PHP Warning:  session_destroy(): Trying to destroy uninitialized session in /home/lrtlogistics/public_html/billing/logout.php on line 3
+[12-Jun-2020 14:50:30 Etc/GMT] PHP Warning:  session_destroy(): Trying to destroy uninitialized session in /home/lrtlogistics/public_html/billing/logout.php on line 3
+[12-Jun-2020 14:51:36 Etc/GMT] PHP Warning:  session_destroy(): Trying to destroy uninitialized session in /home/lrtlogistics/public_html/billing/logout.php on line 3
+[12-Jun-2020 15:39:48 Etc/GMT] PHP Warning:  session_destroy(): Trying to destroy uninitialized session in /home/lrtlogistics/public_html/billing/logout.php on line 3
+[13-Jun-2020 09:10:54 Etc/GMT] PHP Fatal error:  Cannot use [] for reading in /home/lrtlogistics/public_html/billing/city_details.php on line 69
+[13-Jun-2020 11:10:52 Etc/GMT] PHP Warning:  session_destroy(): Trying to destroy uninitialized session in /home/lrtlogistics/public_html/billing/logout.php on line 3
+[16-Jun-2020 09:21:54 Etc/GMT] PHP Warning:  session_destroy(): Trying to destroy uninitialized session in /home/lrtlogistics/public_html/billing/logout.php on line 3
+[16-Jun-2020 09:22:44 Etc/GMT] PHP Warning:  session_destroy(): Trying to destroy uninitialized session in /home/lrtlogistics/public_html/billing/logout.php on line 3
+[19-Jun-2020 10:29:17 Etc/GMT] PHP Warning:  session_destroy(): Trying to destroy uninitialized session in /home/lrtlogistics/public_html/billing/logout.php on line 3
+[19-Jun-2020 10:30:30 Etc/GMT] PHP Warning:  session_destroy(): Trying to destroy uninitialized session in /home/lrtlogistics/public_html/billing/logout.php on line 3
+[19-Jun-2020 12:56:43 Etc/GMT] PHP Warning:  session_destroy(): Trying to destroy uninitialized session in /home/lrtlogistics/public_html/billing/logout.php on line 3
+[19-Jun-2020 12:56:57 Etc/GMT] PHP Warning:  session_destroy(): Trying to destroy uninitialized session in /home/lrtlogistics/public_html/billing/logout.php on line 3
+[19-Jun-2020 13:21:14 Etc/GMT] PHP Warning:  session_destroy(): Trying to destroy uninitialized session in /home/lrtlogistics/public_html/billing/logout.php on line 3
+[19-Jun-2020 13:21:23 Etc/GMT] PHP Warning:  session_destroy(): Trying to destroy uninitialized session in /home/lrtlogistics/public_html/billing/logout.php on line 3
+[20-Jun-2020 05:26:22 Etc/GMT] PHP Warning:  session_destroy(): Trying to destroy uninitialized session in /home/lrtlogistics/public_html/billing/logout.php on line 3
+[20-Jun-2020 05:26:35 Etc/GMT] PHP Warning:  session_destroy(): Trying to destroy uninitialized session in /home/lrtlogistics/public_html/billing/logout.php on line 3
+[20-Jun-2020 05:26:43 Etc/GMT] PHP Warning:  session_destroy(): Trying to destroy uninitialized session in /home/lrtlogistics/public_html/billing/logout.php on line 3
+[24-Jun-2020 11:47:09 Etc/GMT] PHP Warning:  session_destroy(): Trying to destroy uninitialized session in /home/lrtlogistics/public_html/billing/logout.php on line 3
+[25-Jun-2020 09:36:24 Etc/GMT] PHP Parse error:  syntax error, unexpected ';' in /home/lrtlogistics/public_html/billing/add-user.php on line 121
+[25-Jun-2020 09:36:34 Etc/GMT] PHP Parse error:  syntax error, unexpected ';' in /home/lrtlogistics/public_html/billing/add-user.php on line 121
+[27-Jun-2020 14:59:25 Asia/Kolkata] PHP Fatal error:  Call to undefined method user::selectcityrates() in /home/lrtlogistics/public_html/billing/edit_rates.php on line 16
+[27-Jun-2020 11:52:31 Etc/GMT] PHP Parse error:  syntax error, unexpected end of file in /home/lrtlogistics/public_html/billing/edit_rates.php on line 250
+[28-Jun-2020 17:56:12 Etc/GMT] PHP Warning:  session_destroy(): Trying to destroy uninitialized session in /home/lrtlogistics/public_html/billing/logout.php on line 3
+[29-Jun-2020 07:57:34 Etc/GMT] PHP Warning:  session_destroy(): Trying to destroy uninitialized session in /home/lrtlogistics/public_html/billing/logout.php on line 3
+[29-Jun-2020 13:52:54 Etc/GMT] PHP Parse error:  syntax error, unexpected end of file in /home/lrtlogistics/public_html/billing/city_details.php on line 91
+[29-Jun-2020 14:38:28 Etc/GMT] PHP Warning:  session_destroy(): Trying to destroy uninitialized session in /home/lrtlogistics/public_html/billing/logout.php on line 3
+[29-Jun-2020 14:43:46 Etc/GMT] PHP Warning:  session_destroy(): Trying to destroy uninitialized session in /home/lrtlogistics/public_html/billing/logout.php on line 3
+[29-Jun-2020 14:44:02 Etc/GMT] PHP Warning:  session_destroy(): Trying to destroy uninitialized session in /home/lrtlogistics/public_html/billing/logout.php on line 3
+[30-Jun-2020 08:22:51 Etc/GMT] PHP Warning:  session_destroy(): Trying to destroy uninitialized session in /home/lrtlogistics/public_html/billing/logout.php on line 3
+[30-Jun-2020 08:33:30 Etc/GMT] PHP Warning:  session_destroy(): Trying to destroy uninitialized session in /home/lrtlogistics/public_html/billing/logout.php on line 3
+[30-Jun-2020 08:34:00 Etc/GMT] PHP Warning:  session_destroy(): Trying to destroy uninitialized session in /home/lrtlogistics/public_html/billing/logout.php on line 3
+[30-Jun-2020 08:47:53 Etc/GMT] PHP Warning:  session_destroy(): Trying to destroy uninitialized session in /home/lrtlogistics/public_html/billing/logout.php on line 3
+[30-Jun-2020 08:47:59 Etc/GMT] PHP Warning:  session_destroy(): Trying to destroy uninitialized session in /home/lrtlogistics/public_html/billing/logout.php on line 3
+[30-Jun-2020 14:55:33 Etc/GMT] PHP Warning:  session_destroy(): Trying to destroy uninitialized session in /home/lrtlogistics/public_html/billing/logout.php on line 3
+[03-Jul-2020 05:01:11 Etc/GMT] PHP Warning:  session_destroy(): Trying to destroy uninitialized session in /home/lrtlogistics/public_html/billing/logout.php on line 3
+[03-Jul-2020 05:06:56 Etc/GMT] PHP Warning:  session_destroy(): Trying to destroy uninitialized session in /home/lrtlogistics/public_html/billing/logout.php on line 3
+[03-Jul-2020 05:07:12 Etc/GMT] PHP Warning:  session_destroy(): Trying to destroy uninitialized session in /home/lrtlogistics/public_html/billing/logout.php on line 3
+[03-Jul-2020 05:55:08 Etc/GMT] PHP Warning:  session_destroy(): Trying to destroy uninitialized session in /home/lrtlogistics/public_html/billing/logout.php on line 3
+[04-Jul-2020 06:55:45 Etc/GMT] PHP Warning:  session_destroy(): Trying to destroy uninitialized session in /home/lrtlogistics/public_html/billing/logout.php on line 3
+[04-Jul-2020 06:58:32 Etc/GMT] PHP Warning:  session_destroy(): Trying to destroy uninitialized session in /home/lrtlogistics/public_html/billing/logout.php on line 3
+[04-Jul-2020 17:05:16 Asia/Kolkata] PHP Fatal error:  Call to a member function post() on null in /home/lrtlogistics/public_html/billing/Database/clsuser.php on line 250
+[04-Jul-2020 17:06:21 Asia/Kolkata] PHP Fatal error:  Call to a member function post() on null in /home/lrtlogistics/public_html/billing/Database/clsuser.php on line 254
+[04-Jul-2020 17:06:28 Asia/Kolkata] PHP Fatal error:  Call to a member function post() on null in /home/lrtlogistics/public_html/billing/Database/clsuser.php on line 254
+[04-Jul-2020 19:36:33 Asia/Kolkata] PHP Fatal error:  Call to undefined function multiexplode() in /home/lrtlogistics/public_html/billing/clientrate.php on line 11
+[04-Jul-2020 20:06:36 Asia/Kolkata] PHP Fatal error:  Call to undefined function mysql_num_row() in /home/lrtlogistics/public_html/billing/clientrate.php on line 47
+[06-Jul-2020 04:59:32 Etc/GMT] PHP Warning:  session_destroy(): Trying to destroy uninitialized session in /home/lrtlogistics/public_html/billing/logout.php on line 3
+[06-Jul-2020 13:59:34 Etc/GMT] PHP Warning:  session_destroy(): Trying to destroy uninitialized session in /home/lrtlogistics/public_html/billing/logout.php on line 3
+[06-Jul-2020 14:00:30 Etc/GMT] PHP Warning:  session_destroy(): Trying to destroy uninitialized session in /home/lrtlogistics/public_html/billing/logout.php on line 3
+[07-Jul-2020 08:11:52 Etc/GMT] PHP Warning:  session_destroy(): Trying to destroy uninitialized session in /home/lrtlogistics/public_html/billing/logout.php on line 3
+[07-Jul-2020 15:03:06 Etc/GMT] PHP Warning:  session_destroy(): Trying to destroy uninitialized session in /home/lrtlogistics/public_html/billing/logout.php on line 3
+[11-Jul-2020 16:22:32 Etc/GMT] PHP Warning:  session_destroy(): Trying to destroy uninitialized session in /home/lrtlogistics/public_html/billing/logout.php on line 3
+[17-Jul-2020 10:32:21 Etc/GMT] PHP Parse error:  syntax error, unexpected '}', expecting ',' or ';' in /home/lrtlogistics/public_html/billing/print-stock.php on line 101
+[17-Jul-2020 11:34:15 Etc/GMT] PHP Warning:  session_destroy(): Trying to destroy uninitialized session in /home/lrtlogistics/public_html/billing/logout.php on line 3
+[17-Jul-2020 11:34:37 Etc/GMT] PHP Warning:  session_destroy(): Trying to destroy uninitialized session in /home/lrtlogistics/public_html/billing/logout.php on line 3
+[17-Jul-2020 16:22:39 Etc/GMT] PHP Warning:  session_destroy(): Trying to destroy uninitialized session in /home/lrtlogistics/public_html/billing/logout.php on line 3
+[18-Jul-2020 07:05:29 Etc/GMT] PHP Warning:  session_destroy(): Trying to destroy uninitialized session in /home/lrtlogistics/public_html/billing/logout.php on line 3
+[18-Jul-2020 07:05:50 Etc/GMT] PHP Warning:  session_destroy(): Trying to destroy uninitialized session in /home/lrtlogistics/public_html/billing/logout.php on line 3
+[18-Jul-2020 07:08:53 Etc/GMT] PHP Warning:  session_destroy(): Trying to destroy uninitialized session in /home/lrtlogistics/public_html/billing/logout.php on line 3
+[18-Jul-2020 09:31:47 Etc/GMT] PHP Warning:  session_destroy(): Trying to destroy uninitialized session in /home/lrtlogistics/public_html/billing/logout.php on line 3
+[18-Jul-2020 09:32:29 Etc/GMT] PHP Warning:  session_destroy(): Trying to destroy uninitialized session in /home/lrtlogistics/public_html/billing/logout.php on line 3
+[18-Jul-2020 09:32:57 Etc/GMT] PHP Warning:  session_destroy(): Trying to destroy uninitialized session in /home/lrtlogistics/public_html/billing/logout.php on line 3
+[18-Jul-2020 10:13:15 Etc/GMT] PHP Warning:  session_destroy(): Trying to destroy uninitialized session in /home/lrtlogistics/public_html/billing/logout.php on line 3
+[18-Jul-2020 10:14:44 Etc/GMT] PHP Parse error:  syntax error, unexpected 'var_dump' (T_STRING) in /home/lrtlogistics/public_html/billing/assign-invoice.php on line 12
+[18-Jul-2020 10:14:46 Etc/GMT] PHP Parse error:  syntax error, unexpected 'var_dump' (T_STRING) in /home/lrtlogistics/public_html/billing/assign-invoice.php on line 12
+[18-Jul-2020 10:14:49 Etc/GMT] PHP Parse error:  syntax error, unexpected 'var_dump' (T_STRING) in /home/lrtlogistics/public_html/billing/assign-invoice.php on line 12
+[18-Jul-2020 10:21:31 Etc/GMT] PHP Warning:  session_destroy(): Trying to destroy uninitialized session in /home/lrtlogistics/public_html/billing/logout.php on line 3
+[20-Jul-2020 12:53:43 Etc/GMT] PHP Warning:  session_destroy(): Trying to destroy uninitialized session in /home/lrtlogistics/public_html/billing/logout.php on line 3
+[21-Jul-2020 13:42:32 Asia/Kolkata] PHP Fatal error:  Call to undefined function reload() in /home/lrtlogistics/public_html/billing/add-invoice.php on line 25
+[21-Jul-2020 15:09:19 Asia/Kolkata] PHP Warning:  mysql_num_rows() expects parameter 1 to be resource, boolean given in /home/lrtlogistics/public_html/billing/print_invoice.php on line 89
+[21-Jul-2020 15:11:05 Asia/Kolkata] PHP Warning:  mysql_num_rows() expects parameter 1 to be resource, boolean given in /home/lrtlogistics/public_html/billing/print_invoice.php on line 89
+[21-Jul-2020 15:11:40 Asia/Kolkata] PHP Warning:  mysql_num_rows() expects parameter 1 to be resource, boolean given in /home/lrtlogistics/public_html/billing/print_invoice.php on line 89
+[21-Jul-2020 10:51:16 Etc/GMT] PHP Warning:  session_destroy(): Trying to destroy uninitialized session in /home/lrtlogistics/public_html/billing/logout.php on line 3
+[21-Jul-2020 17:12:45 Asia/Kolkata] PHP Warning:  mysql_num_rows() expects parameter 1 to be resource, null given in /home/lrtlogistics/public_html/billing/print_invoice.php on line 85
+[21-Jul-2020 17:12:45 Asia/Kolkata] PHP Warning:  mysql_fetch_assoc() expects parameter 1 to be resource, null given in /home/lrtlogistics/public_html/billing/print_invoice.php on line 128
+[21-Jul-2020 17:13:18 Asia/Kolkata] PHP Warning:  mysql_num_rows() expects parameter 1 to be resource, string given in /home/lrtlogistics/public_html/billing/print_invoice.php on line 85
+[21-Jul-2020 17:13:18 Asia/Kolkata] PHP Warning:  mysql_fetch_assoc() expects parameter 1 to be resource, string given in /home/lrtlogistics/public_html/billing/print_invoice.php on line 128
+[22-Jul-2020 07:51:35 Etc/GMT] PHP Warning:  session_destroy(): Trying to destroy uninitialized session in /home/lrtlogistics/public_html/billing/logout.php on line 3
+[22-Jul-2020 08:12:04 Etc/GMT] PHP Parse error:  syntax error, unexpected '" onclick="' (T_CONSTANT_ENCAPSED_STRING), expecting ',' or ';' in /home/lrtlogistics/public_html/billing/add-invoice.php on line 189
+[22-Jul-2020 08:36:46 Etc/GMT] PHP Warning:  session_destroy(): Trying to destroy uninitialized session in /home/lrtlogistics/public_html/billing/logout.php on line 3
+[22-Jul-2020 08:37:55 Etc/GMT] PHP Warning:  session_destroy(): Trying to destroy uninitialized session in /home/lrtlogistics/public_html/billing/logout.php on line 3
+[22-Jul-2020 10:29:42 Etc/GMT] PHP Warning:  session_destroy(): Trying to destroy uninitialized session in /home/lrtlogistics/public_html/billing/logout.php on line 3
+[22-Jul-2020 18:29:07 Asia/Kolkata] PHP Warning:  mysql_fetch_assoc() expects parameter 1 to be resource, boolean given in /home/lrtlogistics/public_html/billing/close_invoice_view.php on line 7
+[22-Jul-2020 18:30:01 Asia/Kolkata] PHP Warning:  mysql_fetch_assoc() expects parameter 1 to be resource, boolean given in /home/lrtlogistics/public_html/billing/close_invoice_view.php on line 7
+[23-Jul-2020 10:22:55 Etc/GMT] PHP Warning:  session_destroy(): Trying to destroy uninitialized session in /home/lrtlogistics/public_html/billing/logout.php on line 3
+[23-Jul-2020 10:38:40 Etc/GMT] PHP Warning:  session_destroy(): Trying to destroy uninitialized session in /home/lrtlogistics/public_html/billing/logout.php on line 3
+[24-Jul-2020 12:49:52 Etc/GMT] PHP Warning:  session_destroy(): Trying to destroy uninitialized session in /home/lrtlogistics/public_html/billing/logout.php on line 3
+[24-Jul-2020 12:51:19 Etc/GMT] PHP Warning:  session_destroy(): Trying to destroy uninitialized session in /home/lrtlogistics/public_html/billing/logout.php on line 3
+[24-Jul-2020 13:04:30 Etc/GMT] PHP Warning:  session_destroy(): Trying to destroy uninitialized session in /home/lrtlogistics/public_html/billing/logout.php on line 3
+[24-Jul-2020 13:06:03 Etc/GMT] PHP Warning:  session_destroy(): Trying to destroy uninitialized session in /home/lrtlogistics/public_html/billing/logout.php on line 3
+[25-Jul-2020 14:46:52 Asia/Kolkata] PHP Fatal error:  Call to undefined method user::gettoforwardfreight() in /home/lrtlogistics/public_html/billing/assigned-invoice.php on line 14
+[25-Jul-2020 14:47:03 Asia/Kolkata] PHP Fatal error:  Call to undefined method user::gettoforwardfreight() in /home/lrtlogistics/public_html/billing/assigned-invoice.php on line 14
+[25-Jul-2020 15:50:15 Asia/Kolkata] PHP Fatal error:  Unsupported operand types in /home/lrtlogistics/public_html/billing/assigned-invoice.php on line 16
+[25-Jul-2020 15:50:51 Asia/Kolkata] PHP Fatal error:  Unsupported operand types in /home/lrtlogistics/public_html/billing/assigned-invoice.php on line 16
+[25-Jul-2020 15:50:54 Asia/Kolkata] PHP Fatal error:  Unsupported operand types in /home/lrtlogistics/public_html/billing/assigned-invoice.php on line 16
+[30-Jul-2020 13:07:43 Etc/GMT] PHP Parse error:  syntax error, unexpected 'if' (T_IF) in /home/lrtlogistics/public_html/billing/Database/clsuser.php on line 617
+[31-Jul-2020 09:03:37 Etc/GMT] PHP Parse error:  syntax error, unexpected 'close_lorry' (T_STRING) in /home/lrtlogistics/public_html/billing/Database/clsuser.php on line 1386
+[31-Jul-2020 09:03:54 Etc/GMT] PHP Parse error:  syntax error, unexpected 'close_lorry' (T_STRING) in /home/lrtlogistics/public_html/billing/Database/clsuser.php on line 1386
+[31-Jul-2020 09:05:01 Etc/GMT] PHP Parse error:  syntax error, unexpected 'close_lorry' (T_STRING) in /home/lrtlogistics/public_html/billing/Database/clsuser.php on line 1386
+[31-Jul-2020 09:32:00 Etc/GMT] PHP Parse error:  syntax error, unexpected '}', expecting ',' or ';' in /home/lrtlogistics/public_html/billing/Database/clsuser.php on line 1385
+[31-Jul-2020 15:40:11 Asia/Kolkata] PHP Warning:  mysql_fetch_assoc() expects parameter 1 to be resource, boolean given in /home/lrtlogistics/public_html/billing/print_lorry.php on line 13
+[07-Aug-2020 07:05:09 Etc/GMT] PHP Parse error:  syntax error, unexpected '<' in /home/lrtlogistics/public_html/billing/ajax_data_chitta.php on line 15
+[11-Aug-2020 16:23:26 Asia/Kolkata] PHP Fatal error:  Call to undefined function printpage() in /home/lrtlogistics/public_html/billing/Database/clsuser.php on line 264
+[14-Aug-2020 06:33:58 Etc/GMT] PHP Parse error:  syntax error, unexpected '}' in /home/lrtlogistics/public_html/billing/print-stock.php on line 125
+[14-Aug-2020 06:34:54 Etc/GMT] PHP Parse error:  syntax error, unexpected 'if' (T_IF) in /home/lrtlogistics/public_html/billing/print-stock.php on line 117
+[14-Aug-2020 15:08:04 Asia/Kolkata] PHP Warning:  mysql_connect(): No route to host in /home/lrtlogistics/public_html/billing/Database/clslocaldatabase.php on line 13
+[14-Aug-2020 17:26:02 Asia/Kolkata] PHP Warning:  mysql_connect(): No route to host in /home/lrtlogistics/public_html/billing/Database/clslocaldatabase.php on line 13
+[14-Aug-2020 17:42:26 Asia/Kolkata] PHP Warning:  mysql_connect(): No route to host in /home/lrtlogistics/public_html/billing/Database/clslocaldatabase.php on line 13
+[14-Aug-2020 17:42:29 Asia/Kolkata] PHP Warning:  mysql_connect(): No route to host in /home/lrtlogistics/public_html/billing/Database/clslocaldatabase.php on line 13
+[14-Aug-2020 17:42:32 Asia/Kolkata] PHP Warning:  mysql_connect(): No route to host in /home/lrtlogistics/public_html/billing/Database/clslocaldatabase.php on line 13
+[14-Aug-2020 17:42:39 Asia/Kolkata] PHP Warning:  mysql_connect(): No route to host in /home/lrtlogistics/public_html/billing/Database/clslocaldatabase.php on line 13
+[14-Aug-2020 17:42:43 Asia/Kolkata] PHP Warning:  mysql_connect(): No route to host in /home/lrtlogistics/public_html/billing/Database/clslocaldatabase.php on line 13
+[14-Aug-2020 17:44:08 Asia/Kolkata] PHP Warning:  mysql_connect(): No route to host in /home/lrtlogistics/public_html/billing/Database/clslocaldatabase.php on line 13
+[14-Aug-2020 17:44:11 Asia/Kolkata] PHP Warning:  mysql_connect(): No route to host in /home/lrtlogistics/public_html/billing/Database/clslocaldatabase.php on line 13
+[14-Aug-2020 17:44:13 Asia/Kolkata] PHP Warning:  mysql_connect(): No route to host in /home/lrtlogistics/public_html/billing/Database/clslocaldatabase.php on line 13
+[14-Aug-2020 17:44:14 Asia/Kolkata] PHP Warning:  mysql_connect(): No route to host in /home/lrtlogistics/public_html/billing/Database/clslocaldatabase.php on line 13
+[14-Aug-2020 17:44:17 Asia/Kolkata] PHP Warning:  mysql_connect(): No route to host in /home/lrtlogistics/public_html/billing/Database/clslocaldatabase.php on line 13
+[14-Aug-2020 17:44:21 Asia/Kolkata] PHP Warning:  mysql_connect(): No route to host in /home/lrtlogistics/public_html/billing/Database/clslocaldatabase.php on line 13
+[14-Aug-2020 17:44:38 Asia/Kolkata] PHP Warning:  mysql_connect(): No route to host in /home/lrtlogistics/public_html/billing/Database/clslocaldatabase.php on line 13
+[14-Aug-2020 17:44:45 Asia/Kolkata] PHP Warning:  mysql_connect(): No route to host in /home/lrtlogistics/public_html/billing/Database/clslocaldatabase.php on line 13
+[14-Aug-2020 17:44:59 Asia/Kolkata] PHP Warning:  mysql_connect(): No route to host in /home/lrtlogistics/public_html/billing/Database/clslocaldatabase.php on line 13
+[14-Aug-2020 17:45:01 Asia/Kolkata] PHP Warning:  mysql_connect(): No route to host in /home/lrtlogistics/public_html/billing/Database/clslocaldatabase.php on line 13
+[14-Aug-2020 17:46:55 Asia/Kolkata] PHP Warning:  mysql_connect(): No route to host in /home/lrtlogistics/public_html/billing/Database/clslocaldatabase.php on line 13
+[14-Aug-2020 17:46:58 Asia/Kolkata] PHP Warning:  mysql_connect(): No route to host in /home/lrtlogistics/public_html/billing/Database/clslocaldatabase.php on line 13
+[14-Aug-2020 17:47:04 Asia/Kolkata] PHP Warning:  mysql_connect(): No route to host in /home/lrtlogistics/public_html/billing/Database/clslocaldatabase.php on line 13
+[14-Aug-2020 17:47:06 Asia/Kolkata] PHP Warning:  mysql_connect(): No route to host in /home/lrtlogistics/public_html/billing/Database/clslocaldatabase.php on line 13
+[14-Aug-2020 18:24:32 Asia/Kolkata] PHP Warning:  mysql_connect(): No route to host in /home/lrtlogistics/public_html/billing/Database/clslocaldatabase.php on line 13
+[18-Aug-2020 14:02:02 Etc/GMT] PHP Parse error:  syntax error, unexpected 'var_dump' (T_STRING) in /home/lrtlogistics/public_html/billing/close_invoice.php on line 18
+[18-Aug-2020 15:49:20 Etc/GMT] PHP Parse error:  syntax error, unexpected ';' in /home/lrtlogistics/public_html/billing/close_invoice_view.php on line 253
